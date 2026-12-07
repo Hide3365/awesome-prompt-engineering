@@ -44,6 +44,7 @@ Prompt engineering is the craft of designing effective prompts to instruct and g
 - **[PromptBase](https://promptbase.com/)** – Marketplace to buy and sell AI prompts.
 - **[FlowGPT](https://flowgpt.com/)** – Community-curated prompt sharing and discovery platform.
 - **[PromptHero](https://prompthero.com/)** – Prompt library focused on generative art and image models.
+- [PromptGallery.in](https://promptgallery.in/) - Free AI image prompt library for gaming, logos, and thumbnail prompts.
 
 ## Prompt Engineering Tools
 
